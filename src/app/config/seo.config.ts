@@ -10,7 +10,7 @@ export const SEO_CONFIG = {  // Configuración general
   // Metadatos por defecto
   defaultMetaTags: {
     title: 'Enzo Meneghini | Especialista en Redes e Infraestructura IT',
-    description: 'Enzo Meneghini, especialista de redes e infraestructura IT en Jujuy, Argentina. Más de 6 años entre data centers, la operación 24/7 de un ISP de más de 50.000 abonados, soporte en un sitio minero con Accenture y liderazgo de equipos. Creador de isitmyisp.',
+    description: 'Enzo Meneghini, especialista de redes e infraestructura IT en Jujuy, Argentina. Más de 6 años entre data centers, la operación 24/7 de la red FTTH de un ISP, soporte en un sitio minero con Accenture y liderazgo de equipos. Creador de isitmyisp.',
     keywords: 'Enzo Meneghini, redes, infraestructura IT, NOC, ISP, GPON/FTTH, BGP, OSPF, IPv6, MikroTik, Cisco, UniFi, Proxmox, Windows Server, Docker, isitmyisp, Jujuy, Argentina',
     author: 'Enzo Meneghini',
     image: `${SOCIAL_CONFIG.portfolioUrl}/assets/og-image.png`,
@@ -33,7 +33,7 @@ export const SEO_CONFIG = {  // Configuración general
   routes: {
     home: {
       title: 'Inicio | Enzo Meneghini | Especialista en Redes e Infraestructura IT',
-      description: 'Enzo Meneghini, especialista de redes e infraestructura IT en Jujuy, Argentina. Más de 6 años entre data centers, la operación 24/7 de un ISP de más de 50.000 abonados, soporte en un sitio minero con Accenture y liderazgo de equipos. Creador de isitmyisp.',
+      description: 'Enzo Meneghini, especialista de redes e infraestructura IT en Jujuy, Argentina. Más de 6 años entre data centers, la operación 24/7 de la red FTTH de un ISP, soporte en un sitio minero con Accenture y liderazgo de equipos. Creador de isitmyisp.',
       keywords: 'Enzo Meneghini, redes, infraestructura IT, NOC, ISP, GPON/FTTH, BGP, OSPF, IPv6, MikroTik, Cisco, UniFi, Proxmox, Windows Server, Docker, isitmyisp, Jujuy, Argentina',
       canonicalUrl: '/',
     },
@@ -77,7 +77,7 @@ export const SEO_CONFIG = {  // Configuración general
       "@context": "https://schema.org",
       "@type": "WebSite",      "name": "Portfolio de Enzo Meneghini",
       "url": `${SOCIAL_CONFIG.portfolioUrl}/`,
-      "description": "Enzo Meneghini, especialista de redes e infraestructura IT en Jujuy, Argentina. Más de 6 años entre data centers, la operación 24/7 de un ISP de más de 50.000 abonados, soporte en un sitio minero con Accenture y liderazgo de equipos. Creador de isitmyisp.",
+      "description": "Enzo Meneghini, especialista de redes e infraestructura IT en Jujuy, Argentina. Más de 6 años entre data centers, la operación 24/7 de la red FTTH de un ISP, soporte en un sitio minero con Accenture y liderazgo de equipos. Creador de isitmyisp.",
       "author": {
         "@type": "Person",
         "name": "Enzo Meneghini"

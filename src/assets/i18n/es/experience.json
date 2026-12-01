@@ -49,7 +49,7 @@
             "title": "Logros y responsabilidades:",
             "icon": "📡",
             "content": [
-              "Operé la red FTTH de más de 50.000 abonados en turnos 24/7, sosteniendo una disponibilidad cercana al 99% incluso durante la migración a dual stack y ruteo dinámico, con monitoreo en Grafana y Prometheus.",
+              "Operé la red FTTH de un ISP en turnos 24/7, sosteniendo una disponibilidad cercana al 99% incluso durante la migración a dual stack y ruteo dinámico, con monitoreo en Grafana y Prometheus.",
               "Participé en el diseño y la migración de la red hacia una infraestructura mínima con dual stack IPv4/IPv6 y ruteo dinámico (BGP y OSPF).",
               "Lideré reuniones técnicas en inglés con equipos internacionales y resolví incidentes críticos en un tiempo promedio de 10 minutos.",
               "Provisioné, diagnostiqué y puse en servicio abonados sobre OLTs y ONTs, con configuración de switches, routers y BGP.",
@@ -126,7 +126,7 @@
               "Reduje un 90% la factura de conectividad: reemplazamos una tirada de fibra exclusiva por conexiones individuales y pasamos varias conexiones a WireGuard.",
               "Definí políticas y estándares de calidad del área, un plan de recuperación ante desastres y un plan de backups.",
               "Automaticé el despliegue de aplicaciones al hacer merge a main, eliminando la intervención manual de infraestructura.",
-              "Implementé redes Wi-Fi corporativa y de uso general con UniFi, y reemplacé L2TP por WireGuard para reducir la dependencia de proveedores.",
+              "Implementé redes Wi-Fi corporativa y de uso general con UniFi, y pasé de L2TP/IPsec a WireGuard el enlace entre sedes que más estabilidad necesitaba, por sus cortes frecuentes.",
               "Gestioné el presupuesto del área de infraestructura: compras, cotizaciones y selección de proveedores, además de la parte contable del área y sus pagos.",
               "Implementé el inventario de activos de TI con GLPI.",
               "Implementé servicios de IA on-premise con un LLM local sobre Ollama."

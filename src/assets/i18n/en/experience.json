@@ -49,7 +49,7 @@
             "title": "Achievements and responsibilities:",
             "icon": "📡",
             "content": [
-              "Operated the FTTH network of more than 50,000 subscribers in 24/7 shifts, keeping availability close to 99% even during the migration to dual stack and dynamic routing, with monitoring in Grafana and Prometheus.",
+              "Operated an ISP's FTTH network in 24/7 shifts, keeping availability close to 99% even during the migration to dual stack and dynamic routing, with monitoring in Grafana and Prometheus.",
               "Took part in the design and migration of the network to a minimal infrastructure with IPv4/IPv6 dual stack and dynamic routing (BGP and OSPF).",
               "Led technical meetings in English with international teams and resolved critical incidents in an average of 10 minutes.",
               "Provisioned, troubleshot and activated subscribers on OLTs and ONTs, configuring switches, routers and BGP.",
@@ -126,7 +126,7 @@
               "Cut the connectivity bill by 90%: we replaced a dedicated fiber run with individual connections and moved several links to WireGuard.",
               "Defined the area's policies and quality standards, a disaster recovery plan and a backup plan.",
               "Automated application deployment on merge to main, removing manual infrastructure work.",
-              "Deployed corporate and general-use Wi-Fi networks with UniFi, and replaced L2TP with WireGuard to reduce vendor dependency.",
+              "Deployed corporate and general-use Wi-Fi networks with UniFi, and moved the most stability-critical inter-site link from L2TP/IPsec to WireGuard due to frequent drops.",
               "Managed the infrastructure area's budget: purchasing, quotes and vendor selection, as well as the area's accounting and payments.",
               "Implemented the IT asset inventory with GLPI.",
               "Deployed on-premise AI services with a local LLM on Ollama."
